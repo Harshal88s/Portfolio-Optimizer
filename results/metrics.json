@@ -1,0 +1,117 @@
+{
+  "settings": {
+    "tickers": [
+      "INTENTECH.NS",
+      "TCS.NS",
+      "HDFCBANK.NS",
+      "INFY.NS"
+    ],
+    "start": "2020-11-18",
+    "end": "2025-11-18",
+    "rf": 0.055,
+    "simulations": 25000,
+    "seed": 777,
+    "lookback": 252,
+    "rebalance": 63,
+    "cost_bps": 10.0,
+    "data": "data/prices.csv",
+    "out": "results",
+    "refresh": false
+  },
+  "in_sample": {
+    "Max Sharpe (Monte Carlo best)": {
+      "Exp. return": 0.2895194198606527,
+      "Volatility": 0.3275751449312025,
+      "Sharpe": 0.7159255623924294,
+      "Intense Technologies": 0.525009395613902,
+      "TCS": 0.0034164564996545924,
+      "HDFC Bank": 0.22859256753737073,
+      "Infosys": 0.24298158034907258
+    },
+    "Max Sharpe (SLSQP optimiser)": {
+      "Exp. return": 0.28529885726277615,
+      "Volatility": 0.32155797645918194,
+      "Sharpe": 0.7161969975016618,
+      "Intense Technologies": 0.5122316832355791,
+      "TCS": 8.156470648752973e-19,
+      "HDFC Bank": 0.23647370804903536,
+      "Infosys": 0.25129460871538545
+    },
+    "Min volatility (SLSQP)": {
+      "Exp. return": 0.10622652199095454,
+      "Volatility": 0.16396822609375597,
+      "Sharpe": 0.31241737019014615,
+      "Intense Technologies": 0.03290938840263278,
+      "TCS": 0.43046874621933473,
+      "HDFC Bank": 0.45005328222513363,
+      "Infosys": 0.08656858315289892
+    },
+    "Equal weight": {
+      "Exp. return": 0.1880705716292634,
+      "Volatility": 0.20924154136652034,
+      "Sharpe": 0.6359663131909778,
+      "Intense Technologies": 0.25,
+      "TCS": 0.25,
+      "HDFC Bank": 0.25,
+      "Infosys": 0.25
+    }
+  },
+  "out_of_sample": {
+    "Max Sharpe": {
+      "CAGR": 0.046740408768443764,
+      "Ann. volatility": 0.28766061005930543,
+      "Sharpe": 0.10869008029564367,
+      "Sortino": 0.17180530394181223,
+      "Max drawdown": -0.34708608303161204,
+      "1-day VaR 95% (hist.)": 0.025747476661576917,
+      "1-day CVaR 95% (hist.)": 0.037573575133936735,
+      "1-day VaR 95% (normal)": 0.029463928183822177,
+      "Beta vs benchmark": 1.0166590095519068,
+      "Alpha (ann.)": -0.03303632348973189,
+      "R-squared": 0.23597261874797149,
+      "Avg. one-way turnover / rebalance": 0.38865484712755494
+    },
+    "Min volatility": {
+      "CAGR": 0.05110976438042658,
+      "Ann. volatility": 0.16462823397682275,
+      "Sharpe": 0.051045600162341075,
+      "Sortino": 0.0717981469386763,
+      "Max drawdown": -0.2222114756945155,
+      "1-day VaR 95% (hist.)": 0.01612103924052403,
+      "1-day CVaR 95% (hist.)": 0.02325653903154287,
+      "1-day VaR 95% (normal)": 0.016806524143134587,
+      "Beta vs benchmark": 0.9541004959850607,
+      "Alpha (ann.)": -0.05194189785477274,
+      "R-squared": 0.6345288657009227,
+      "Avg. one-way turnover / rebalance": 0.0906521292813194
+    },
+    "Equal weight": {
+      "CAGR": 0.0925688310508701,
+      "Ann. volatility": 0.21465644195138062,
+      "Sharpe": 0.263010429803345,
+      "Sortino": 0.4048621368004248,
+      "Max drawdown": -0.26341452084336214,
+      "1-day VaR 95% (hist.)": 0.01911115042954171,
+      "1-day CVaR 95% (hist.)": 0.026936315228557738,
+      "1-day VaR 95% (normal)": 0.021799561052657148,
+      "Beta vs benchmark": 1.0338831227893244,
+      "Alpha (ann.)": -0.008934694917961417,
+      "R-squared": 0.43825493798991055,
+      "Avg. one-way turnover / rebalance": 0.06696469969956644
+    },
+    "Nifty 50": {
+      "CAGR": 0.11490246280125982,
+      "Ann. volatility": 0.1374471976322457,
+      "Sharpe": 0.46016595227796103,
+      "Sortino": 0.6439816156340822,
+      "Max drawdown": -0.1646593401753178,
+      "1-day VaR 95% (hist.)": 0.0134628089402903,
+      "1-day CVaR 95% (hist.)": 0.019525075858253846,
+      "1-day VaR 95% (normal)": 0.01377249403584455,
+      "Beta vs benchmark": NaN,
+      "Alpha (ann.)": NaN,
+      "R-squared": NaN,
+      "Avg. one-way turnover / rebalance": NaN
+    }
+  }
+}
