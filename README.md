@@ -135,6 +135,10 @@ The practical lesson is the well-documented one: sample mean returns are too noi
 - Risk-parity and hierarchical risk parity as further benchmarks.
 - A larger universe, such as Nifty 50 constituents, with point-in-time membership.
 
+## Related work
+
+[NSE Equity Research Toolkit](https://github.com/Harshal88s/Portfolio-Optimizer/tree/nse-equity-research-toolkit) (separate branch of this repository): five years of financial statements in SQLite, ROE/ROCE/cash-conversion and valuation ratios computed in SQL, an eight-test forensic red-flag screen and a peer report on Indian IT services.
+
 ## Data note
 
 Price data is downloaded from Yahoo Finance through `yfinance` and is included only so the analysis can be reproduced. It is not investment advice.
