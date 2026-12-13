@@ -1,5 +1,7 @@
 # Portfolio Optimisation Engine (NSE equities)
 
+> **Superseded.** This is the first version (four stocks, 2020 to 2025, quarterly rebalancing, risk-free 5.5%). The newer [portfolio-optimisation-engine](https://github.com/Harshal88s/portfolio-optimisation-engine) uses ten stocks, a monthly walk-forward test with transaction costs, and compares expected against delivered Sharpe. The two are not like-for-like, so their results should not be compared directly. This repository is kept for its exact SLSQP frontier and risk report.
+
 Mean-variance portfolio optimisation for Indian stocks in Python, with a Monte Carlo search, an exact optimiser, a risk report (VaR, CVaR, drawdown, beta) and a walk-forward backtest that checks whether the "optimal" weights hold up on data they were not fitted to.
 
 ![Efficient frontier](results/efficient_frontier.png)
